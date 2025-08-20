@@ -1,0 +1,500 @@
+[2025-08-11 11:30:01.346693 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 11:30:01.346873 +07:00] INFO [src\rendezvous_server.rs:1205] Key: x5Fz8TIDOgaD5QxQmcX17eRmNoxtpEJOebdNFaIEnj4=
+[2025-08-11 11:30:01.356603 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 11:30:01.387855 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 11:30:01.387889 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 11:30:01.387895 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 11:30:01.387898 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 11:30:01.387901 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 11:30:01.390259 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 11:30:01.390266 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 11:30:01.390292 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 11:30:01.390656 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 11:30:01.390743 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 11:30:12.148133 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 11:30:12.148201 +07:00] INFO [src\rendezvous_server.rs:1205] Key: x5Fz8TIDOgaD5QxQmcX17eRmNoxtpEJOebdNFaIEnj4=
+[2025-08-11 11:30:12.151920 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 11:30:12.168170 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 11:30:12.168196 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 11:30:12.168201 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 11:30:12.168204 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 11:30:12.168207 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 11:30:12.170409 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 11:30:12.170417 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 11:30:12.170440 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 11:30:12.170764 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 11:30:12.170799 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 11:32:41.710231 +07:00] INFO [src\peer.rs:102] update_pk 511884343 [::ffff:192.168.9.1]:49665 b"5dee1f45-db6f-41a6-908b-adc9667a5b64" b"\x91\x80q\xea\xa1\x13N\xdd:*\xc0\x90\xf1\xdc\xdcI\xb6\x96\x90~\xca\x0fM\x92\x18o\xb2\xebr\x17?\xc4"
+[2025-08-11 11:35:01.292022 +07:00] INFO [src\common.rs:147] Private/public key written to id_ed25519/id_ed25519.pub
+[2025-08-11 11:35:01.292201 +07:00] INFO [src\rendezvous_server.rs:1205] Key: XoMv6GcCNYaIVpK4I7scsyVbkhahHzhPwJBipQkvhwQ=
+[2025-08-11 11:35:01.296296 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 11:35:01.339707 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 11:35:01.339731 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 11:35:01.339736 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 11:35:01.339740 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 11:35:01.339742 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 11:35:01.342394 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 11:35:01.342406 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 11:35:01.342426 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 11:35:01.342777 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 11:35:01.342812 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 11:35:30.643132 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 11:35:30.643188 +07:00] INFO [src\rendezvous_server.rs:1205] Key: XoMv6GcCNYaIVpK4I7scsyVbkhahHzhPwJBipQkvhwQ=
+[2025-08-11 11:35:30.646760 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 11:35:30.661628 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 11:35:30.661651 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 11:35:30.661655 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 11:35:30.661659 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 11:35:30.661661 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 11:35:30.663935 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 11:35:30.663943 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 11:35:30.663967 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 11:35:30.664297 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 11:35:30.664335 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 11:36:10.473052 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 11:36:10.473111 +07:00] INFO [src\rendezvous_server.rs:1205] Key: XoMv6GcCNYaIVpK4I7scsyVbkhahHzhPwJBipQkvhwQ=
+[2025-08-11 11:36:10.476867 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 11:36:10.492163 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 11:36:10.492184 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 11:36:10.492189 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 11:36:10.492192 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 11:36:10.492194 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 11:36:10.494292 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 11:36:10.494299 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 11:36:10.494317 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 11:36:10.494665 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 11:36:10.494698 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 11:43:52.585383 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 11:43:52.585438 +07:00] INFO [src\rendezvous_server.rs:1205] Key: XoMv6GcCNYaIVpK4I7scsyVbkhahHzhPwJBipQkvhwQ=
+[2025-08-11 11:43:52.589934 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 11:43:52.606867 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 11:43:52.606897 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 11:43:52.606902 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 11:43:52.606905 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 11:43:52.606908 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 11:43:52.609052 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 11:43:52.609058 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 11:43:52.609080 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 11:43:52.609431 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 11:43:52.609465 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 11:44:49.191699 +07:00] INFO [src\common.rs:147] Private/public key written to id_ed25519/id_ed25519.pub
+[2025-08-11 11:44:49.191877 +07:00] INFO [src\rendezvous_server.rs:1205] Key: oHXmVjX7Ie3P1PPGic3dUfFveVlyy8AUkfrmeeilBrg=
+[2025-08-11 11:44:49.218087 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 11:44:49.236714 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 11:44:49.236736 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 11:44:49.236740 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 11:44:49.236744 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 11:44:49.236749 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 11:44:49.238885 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 11:44:49.238892 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 11:44:49.238915 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 11:44:49.239241 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 11:44:49.239276 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 11:45:00.445987 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 11:45:00.446061 +07:00] INFO [src\rendezvous_server.rs:1205] Key: oHXmVjX7Ie3P1PPGic3dUfFveVlyy8AUkfrmeeilBrg=
+[2025-08-11 11:45:00.449565 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 11:45:00.463601 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 11:45:00.463624 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 11:45:00.463637 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 11:45:00.463642 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 11:45:00.463645 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 11:45:00.465781 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 11:45:00.465787 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 11:45:00.465811 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 11:45:00.466156 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 11:45:00.466379 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 11:51:22.696163 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 11:51:22.696220 +07:00] INFO [src\rendezvous_server.rs:1205] Key: oHXmVjX7Ie3P1PPGic3dUfFveVlyy8AUkfrmeeilBrg=
+[2025-08-11 11:51:22.699899 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 11:51:22.718322 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 11:51:22.718344 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 11:51:22.718349 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 11:51:22.718352 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 11:51:22.718355 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 11:51:22.720448 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 11:51:22.720454 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 11:51:22.720473 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 11:51:22.720815 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 11:51:22.720856 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 11:54:17.909384 +07:00] INFO [src\peer.rs:102] update_pk 1974600973 [::ffff:192.168.9.23]:52990 b"e834f018-1f6d-4a7b-8301-08cdb0e2cde7" b"q\xb2\x82I\xc6\xc8-\x96\x132\x92&\xca\x96?\xe0y\xb3\x9d\xe5\xf9L\x93\xb1\xcel\x06\xe6:\xc7\x08D"
+[2025-08-11 12:03:40.613609 +07:00] INFO [src\peer.rs:102] update_pk 211948355 [::ffff:192.168.9.19]:53087 b"b80f10f6-9946-4914-b947-fd5a6d00a0ba" b"\xc3\xc6b\xf5\xec<p\xa8\xf0k\x12\x87\xe0Pxh\x03A\xeb\xaf\xe1T\xe55\xba\xdds#\xa3\xea\xf7\n"
+[2025-08-11 13:39:05.911471 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 13:39:05.911573 +07:00] INFO [src\rendezvous_server.rs:1205] Key: oHXmVjX7Ie3P1PPGic3dUfFveVlyy8AUkfrmeeilBrg=
+[2025-08-11 13:39:05.915506 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 13:39:05.937009 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 13:39:05.937035 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 13:39:05.937040 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 13:39:05.937043 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 13:39:05.937045 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 13:39:05.939375 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 13:39:05.939383 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 13:39:05.939402 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 13:39:05.939756 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 13:39:05.939796 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 13:39:24.402046 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 13:39:24.402130 +07:00] INFO [src\rendezvous_server.rs:1205] Key: oHXmVjX7Ie3P1PPGic3dUfFveVlyy8AUkfrmeeilBrg=
+[2025-08-11 13:39:24.405714 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 13:39:24.426892 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 13:39:24.426919 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 13:39:24.426923 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 13:39:24.426928 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 13:39:24.426930 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 13:39:24.429022 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 13:39:24.429028 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 13:39:24.429045 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 13:39:24.429368 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 13:39:24.429400 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 13:44:56.645936 +07:00] ERROR [src\rendezvous_server.rs:255] udp failure: An operation on a socket could not be performed because the system lacked sufficient buffer space or because a queue was full. (os error 10055)
+[2025-08-11 13:44:56.646721 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 14:01:09.199207 +07:00] INFO [src\peer.rs:102] update_pk 220201920 [::ffff:192.168.9.35]:50218 b"6b674116-82e5-4009-8bce-f139d423098d" b"u9\xa0\xa9 e\\\xda,\xbfxF\xcb\xed\x02\xd3\xde\x9b\x11p\x15\xe5a\xc1wC\x15\xc3\xc9\xd2)\xce"
+[2025-08-11 14:05:06.770678 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 14:05:06.770704 +07:00] INFO [src\rendezvous_server.rs:1205] Key: oHXmVjX7Ie3P1PPGic3dUfFveVlyy8AUkfrmeeilBrg=
+[2025-08-11 14:05:06.774653 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 14:05:06.792611 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 14:05:06.792632 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 14:05:06.792636 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 14:05:06.792640 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 14:05:06.792642 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 14:05:06.795507 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 14:05:06.795517 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 14:05:06.795546 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 14:05:06.795853 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 14:05:06.795886 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 14:25:10.893489 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 14:25:10.893569 +07:00] INFO [src\rendezvous_server.rs:1205] Key: oHXmVjX7Ie3P1PPGic3dUfFveVlyy8AUkfrmeeilBrg=
+[2025-08-11 14:25:10.899184 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 14:25:10.940302 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 14:25:10.940328 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 14:25:10.940334 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 14:25:10.940337 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 14:25:10.940340 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 14:25:10.942490 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 14:25:10.942498 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 14:25:10.942516 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 14:25:10.942847 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 14:25:10.942883 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 14:25:56.994354 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 14:25:56.994417 +07:00] INFO [src\rendezvous_server.rs:1205] Key: oHXmVjX7Ie3P1PPGic3dUfFveVlyy8AUkfrmeeilBrg=
+[2025-08-11 14:25:56.998471 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 14:25:57.013357 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 14:25:57.013378 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 14:25:57.013383 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 14:25:57.013386 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 14:25:57.013388 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 14:25:57.016426 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 14:25:57.016436 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 14:25:57.016460 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 14:25:57.016811 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 14:25:57.016845 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 14:26:34.102538 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 14:26:34.102613 +07:00] INFO [src\rendezvous_server.rs:1205] Key: oHXmVjX7Ie3P1PPGic3dUfFveVlyy8AUkfrmeeilBrg=
+[2025-08-11 14:26:34.107325 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 14:26:34.125453 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 14:26:34.125483 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 14:26:34.125488 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 14:26:34.125491 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 14:26:34.125493 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 14:26:34.127592 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 14:26:34.127599 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 14:26:34.127616 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 14:26:34.127953 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 14:26:34.127985 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 14:32:00.502866 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 14:32:00.502925 +07:00] INFO [src\rendezvous_server.rs:1205] Key: oHXmVjX7Ie3P1PPGic3dUfFveVlyy8AUkfrmeeilBrg=
+[2025-08-11 14:32:00.506868 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 14:32:00.523281 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 14:32:00.523302 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 14:32:00.523306 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 14:32:00.523309 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 14:32:00.523312 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 14:32:00.525364 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 14:32:00.525370 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 14:32:00.525392 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 14:32:00.525724 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 14:32:00.525763 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 15:07:34.950558 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 15:07:34.950658 +07:00] INFO [src\rendezvous_server.rs:1205] Key: oHXmVjX7Ie3P1PPGic3dUfFveVlyy8AUkfrmeeilBrg=
+[2025-08-11 15:07:34.954865 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 15:07:34.970135 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 15:07:34.970157 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 15:07:34.970161 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 15:07:34.970164 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 15:07:34.970167 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 15:07:34.972428 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 15:07:34.972435 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 15:07:34.972464 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 15:07:34.972819 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 15:07:34.972854 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 15:15:13.521620 +07:00] INFO [src\common.rs:147] Private/public key written to id_ed25519/id_ed25519.pub
+[2025-08-11 15:15:13.521803 +07:00] INFO [src\rendezvous_server.rs:1205] Key: TdsL5oW7TwSsuyB1I6ytXkwgCil+ZKK85oND4I0gTnc=
+[2025-08-11 15:15:13.525460 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 15:15:13.572030 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 15:15:13.572053 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 15:15:13.572057 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 15:15:13.572060 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 15:15:13.572062 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 15:15:13.574458 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 15:15:13.574466 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 15:15:13.574510 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 15:15:13.574849 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 15:15:13.574884 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 15:20:48.825140 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 15:20:48.825198 +07:00] INFO [src\rendezvous_server.rs:1205] Key: TdsL5oW7TwSsuyB1I6ytXkwgCil+ZKK85oND4I0gTnc=
+[2025-08-11 15:20:48.829843 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 15:20:48.847622 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 15:20:48.847643 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 15:20:48.847648 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 15:20:48.847652 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 15:20:48.847654 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 15:20:48.850383 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 15:20:48.850394 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 15:20:48.850413 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 15:20:48.850767 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 15:20:48.850803 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 15:22:18.026115 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 15:22:18.026184 +07:00] INFO [src\rendezvous_server.rs:1205] Key: TdsL5oW7TwSsuyB1I6ytXkwgCil+ZKK85oND4I0gTnc=
+[2025-08-11 15:22:18.029782 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 15:22:18.046085 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 15:22:18.046107 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 15:22:18.046112 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 15:22:18.046115 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 15:22:18.046118 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 15:22:18.048259 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 15:22:18.048266 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 15:22:18.048292 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 15:22:18.048616 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 15:22:18.048649 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 15:23:03.008032 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 15:23:03.008095 +07:00] INFO [src\rendezvous_server.rs:1205] Key: TdsL5oW7TwSsuyB1I6ytXkwgCil+ZKK85oND4I0gTnc=
+[2025-08-11 15:23:03.011897 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 15:23:03.029292 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 15:23:03.029314 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 15:23:03.029319 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 15:23:03.029322 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 15:23:03.029325 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 15:23:03.031511 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 15:23:03.031517 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 15:23:03.031536 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 15:23:03.031863 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 15:23:03.031896 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-11 15:23:39.500064 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-11 15:23:39.500119 +07:00] INFO [src\rendezvous_server.rs:1205] Key: TdsL5oW7TwSsuyB1I6ytXkwgCil+ZKK85oND4I0gTnc=
+[2025-08-11 15:23:39.503871 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-11 15:23:39.518727 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-11 15:23:39.518748 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-11 15:23:39.518753 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-11 15:23:39.518756 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-11 15:23:39.518759 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-11 15:23:39.520947 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-11 15:23:39.520954 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-11 15:23:39.520973 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-11 15:23:39.521305 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-11 15:23:39.521336 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-12 07:51:07.307803 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-12 07:51:07.307878 +07:00] INFO [src\rendezvous_server.rs:1205] Key: TdsL5oW7TwSsuyB1I6ytXkwgCil+ZKK85oND4I0gTnc=
+[2025-08-12 07:51:07.311595 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-12 07:51:07.343646 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-12 07:51:07.343664 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-12 07:51:07.343668 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-12 07:51:07.343671 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-12 07:51:07.343673 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-12 07:51:07.345872 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-12 07:51:07.345879 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-12 07:51:07.345896 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-12 07:51:07.346324 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-12 07:51:07.346349 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-12 08:27:39.808702 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-12 08:27:39.808769 +07:00] INFO [src\rendezvous_server.rs:1205] Key: TdsL5oW7TwSsuyB1I6ytXkwgCil+ZKK85oND4I0gTnc=
+[2025-08-12 08:27:39.812547 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-12 08:27:39.933933 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-12 08:27:39.933960 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-12 08:27:39.933964 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-12 08:27:39.933968 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-12 08:27:39.933971 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-12 08:27:39.937635 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-12 08:27:39.937645 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-12 08:27:39.937666 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-12 08:27:39.938073 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-12 08:27:39.938110 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-12 09:17:43.322892 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 511884343 from [::ffff:192.168.9.1]:50494 to [::ffff:192.168.9.45]:52315
+[2025-08-12 09:17:44.063331 +07:00] INFO [src\peer.rs:102] update_pk 511884343 [::ffff:192.168.9.45]:52315 b"5dee1f45-db6f-41a6-908b-adc9667a5b64" b"\x91\x80q\xea\xa1\x13N\xdd:*\xc0\x90\xf1\xdc\xdcI\xb6\x96\x90~\xca\x0fM\x92\x18o\xb2\xebr\x17?\xc4"
+[2025-08-12 09:17:44.064683 +07:00] INFO [src\peer.rs:130] pk updated instead of insert
+[2025-08-12 09:20:59.558242 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 511884343 from [::ffff:192.168.9.45]:51982 to [::ffff:192.168.9.1]:59289
+[2025-08-12 09:21:00.704376 +07:00] INFO [src\peer.rs:102] update_pk 511884343 [::ffff:192.168.9.1]:59289 b"5dee1f45-db6f-41a6-908b-adc9667a5b64" b"\x91\x80q\xea\xa1\x13N\xdd:*\xc0\x90\xf1\xdc\xdcI\xb6\x96\x90~\xca\x0fM\x92\x18o\xb2\xebr\x17?\xc4"
+[2025-08-12 09:21:00.705340 +07:00] INFO [src\peer.rs:130] pk updated instead of insert
+[2025-08-12 09:37:31.652368 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 511884343 from [::ffff:192.168.9.1]:54097 to [::ffff:192.168.9.45]:54097
+[2025-08-14 07:41:04.121764 +07:00] ERROR [src\rendezvous_server.rs:173] Failed to run hbbs test with 0.0.0.0:21116: Timeout of test_hbbs
+[2025-08-14 07:41:10.650573 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-14 07:41:10.650661 +07:00] INFO [src\rendezvous_server.rs:1205] Key: TdsL5oW7TwSsuyB1I6ytXkwgCil+ZKK85oND4I0gTnc=
+[2025-08-14 07:41:10.654549 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-14 07:41:10.679662 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-14 07:41:10.679697 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-14 07:41:10.679702 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-14 07:41:10.679705 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-14 07:41:10.679707 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-14 07:41:10.681973 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-14 07:41:10.681982 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-14 07:41:10.682001 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-14 07:41:10.682307 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-14 07:41:10.682340 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-14 10:01:03.259796 +07:00] INFO [src\peer.rs:102] update_pk 44366489 [::ffff:192.168.9.1]:54375 b"153463cf-ae0b-4fa4-900f-4f6b6c7e9ea7" b"\xd6\xa0\x9f\x96\xe2e\xc5\xf1(\xe9\xea\xd3=/\xff.\xfe\xaa\xcd\xb6Yk\x15O\x861\x8a!\x98\x82WF"
+[2025-08-14 10:10:53.366442 +07:00] ERROR [src\rendezvous_server.rs:260] udp failure: An existing connection was forcibly closed by the remote host. (os error 10054)
+[2025-08-14 10:10:53.367534 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-14 10:10:57.229670 +07:00] ERROR [src\rendezvous_server.rs:260] udp failure: An existing connection was forcibly closed by the remote host. (os error 10054)
+[2025-08-14 10:10:57.230742 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-14 10:11:02.330047 +07:00] ERROR [src\rendezvous_server.rs:260] udp failure: An existing connection was forcibly closed by the remote host. (os error 10054)
+[2025-08-14 10:11:02.330424 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-14 10:33:20.692633 +07:00] INFO [src\peer.rs:102] update_pk 212273040 [::ffff:192.168.9.9]:53325 b"0620ea6b-44af-4926-8e14-af2379b404f3" b"\x87H\xb0\x07\xea\xd4;\xaa\xe1C\xdfc\xf4\x80\xbe\xc4\xa8\xec \xe3s9\x98N8\n\xe8\xa1\xb8\xdck\xdd"
+[2025-08-16 09:41:06.338597 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-16 09:41:06.338834 +07:00] INFO [src\rendezvous_server.rs:1205] Key: TdsL5oW7TwSsuyB1I6ytXkwgCil+ZKK85oND4I0gTnc=
+[2025-08-16 09:41:06.343797 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-16 09:41:06.384730 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-16 09:41:06.384763 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-16 09:41:06.384768 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-16 09:41:06.384771 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-16 09:41:06.384775 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-16 09:41:06.387171 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-16 09:41:06.387182 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-16 09:41:06.387215 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-16 09:41:06.387569 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-16 09:41:06.387644 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-16 09:41:08.164365 +07:00] INFO [src\peer.rs:102] update_pk 56962066 [::ffff:192.168.9.1]:57218 b"811da5a3-1208-4db5-86d2-2b8803cbbd91" b"\x18\xe9SK\xac8\x81@\xd3\xd1\x8b\xff\x04\xfbn\xfa\x1e\xf4\xe5C\x9c\xd0\xc5\x06\xdd'\xe0Edg/\x90"
+[2025-08-16 09:49:59.309867 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-16 09:49:59.309927 +07:00] INFO [src\rendezvous_server.rs:1205] Key: TdsL5oW7TwSsuyB1I6ytXkwgCil+ZKK85oND4I0gTnc=
+[2025-08-16 09:49:59.314269 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-16 09:49:59.332577 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-16 09:49:59.332599 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-16 09:49:59.332603 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-16 09:49:59.332607 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-16 09:49:59.332609 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-16 09:49:59.334765 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-16 09:49:59.334774 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-16 09:49:59.334793 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-16 09:49:59.335127 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-16 09:49:59.335161 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-16 12:00:39.922681 +07:00] INFO [src\peer.rs:102] update_pk 202305069 [::ffff:192.168.9.59]:61619 b"2ed2665e-517f-46bf-8bfc-5028b2e422c3" b"\xcc\x13\xf3ao`\x0c\x0f:\x07>\xca?\rp\x9abBO^\x94~H\xba\xb3\x05\xc9%\xc8\x06\xce\x8e"
+[2025-08-16 14:31:13.625856 +07:00] INFO [src\peer.rs:102] update_pk 419734762 [::ffff:192.168.9.50]:58754 b"11bde7fa-450b-42e3-ab00-f2a47e471600" b"c\x0e\xd5\x8e\x1dzaJ\xd0b\xe8e\\\x18\x95\x122\x1f\xb1d\x08\xfe\xc4\x0b\x80\xd4\x85-*\xf0\xb3\xc6"
+[2025-08-16 16:00:33.060270 +07:00] ERROR [src\rendezvous_server.rs:255] udp failure: An operation on a socket could not be performed because the system lacked sufficient buffer space or because a queue was full. (os error 10055)
+[2025-08-16 16:00:33.071242 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-16 16:01:24.037101 +07:00] ERROR [src\rendezvous_server.rs:173] Failed to run hbbs test with 0.0.0.0:21116: Timeout of test_hbbs
+[2025-08-16 16:01:29.222485 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-16 16:01:29.222576 +07:00] INFO [src\rendezvous_server.rs:1205] Key: TdsL5oW7TwSsuyB1I6ytXkwgCil+ZKK85oND4I0gTnc=
+[2025-08-16 16:01:29.226328 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-16 16:01:29.250543 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-16 16:01:29.250569 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-16 16:01:29.250573 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-16 16:01:29.250576 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-16 16:01:29.250579 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-16 16:01:29.252938 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-16 16:01:29.252962 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-16 16:01:29.252993 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-16 16:01:29.253299 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-16 16:01:29.253332 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-16 16:47:03.020114 +07:00] ERROR [src\rendezvous_server.rs:255] udp failure: An operation on a socket could not be performed because the system lacked sufficient buffer space or because a queue was full. (os error 10055)
+[2025-08-16 16:47:03.021152 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-18 13:08:49.860091 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-18 13:08:49.861094 +07:00] INFO [src\rendezvous_server.rs:1205] Key: TdsL5oW7TwSsuyB1I6ytXkwgCil+ZKK85oND4I0gTnc=
+[2025-08-18 13:08:49.865999 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-18 13:08:49.933908 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-18 13:08:49.934223 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-18 13:08:49.934230 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-18 13:08:49.934233 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-18 13:08:49.934236 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-18 13:08:49.937246 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-18 13:08:49.937259 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-18 13:08:49.937289 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-18 13:08:49.937633 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-18 13:08:49.937951 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-18 13:17:24.386954 +07:00] ERROR [src\rendezvous_server.rs:255] udp failure: An operation on a socket could not be performed because the system lacked sufficient buffer space or because a queue was full. (os error 10055)
+[2025-08-18 13:17:24.387706 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-18 15:11:58.485389 +07:00] ERROR [src\rendezvous_server.rs:255] udp failure: An operation on a socket could not be performed because the system lacked sufficient buffer space or because a queue was full. (os error 10055)
+[2025-08-18 15:11:58.486002 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-18 15:11:59.368423 +07:00] ERROR [src\rendezvous_server.rs:255] udp failure: An operation on a socket could not be performed because the system lacked sufficient buffer space or because a queue was full. (os error 10055)
+[2025-08-18 15:11:59.368746 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-19 13:08:27.480720 +07:00] INFO [src\peer.rs:102] update_pk 44366489 [::ffff:192.168.9.74]:58364 b"153463cf-ae0b-4fa4-900f-4f6b6c7e9ea7" b"\xd6\xa0\x9f\x96\xe2e\xc5\xf1(\xe9\xea\xd3=/\xff.\xfe\xaa\xcd\xb6Yk\x15O\x861\x8a!\x98\x82WF"
+[2025-08-19 13:08:27.487519 +07:00] INFO [src\peer.rs:130] pk updated instead of insert
+[2025-08-19 14:19:43.497027 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53792
+[2025-08-19 14:19:47.494513 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53792
+[2025-08-19 14:20:17.534934 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:52810
+[2025-08-19 14:20:20.548221 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:52810
+[2025-08-19 14:20:23.549612 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:52810
+[2025-08-19 14:20:27.536571 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:52810
+[2025-08-19 14:20:31.541901 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:52810
+[2025-08-19 14:20:34.542699 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:52810
+[2025-08-19 14:20:38.538935 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:52810
+[2025-08-19 14:20:41.546330 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:52810
+[2025-08-19 14:20:48.549375 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:52810
+[2025-08-19 14:20:52.563025 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:52810
+[2025-08-19 14:22:05.661180 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:22:09.657963 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:22:13.645736 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:22:16.650295 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:22:19.659664 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:22:23.652735 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:22:27.646440 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:22:30.650561 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:22:33.655718 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:22:37.659570 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:22:41.649456 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:22:44.655451 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:22:48.645782 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:22:51.681247 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:22:54.649260 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:22:57.655628 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:23:01.645581 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:23:04.650387 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:53206
+[2025-08-19 14:23:08.662399 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:51271
+[2025-08-19 14:23:11.652202 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:51271
+[2025-08-19 14:23:14.656375 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:51271
+[2025-08-19 14:23:17.659048 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:51271
+[2025-08-19 14:23:21.655944 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:51271
+[2025-08-19 14:23:25.649119 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:51271
+[2025-08-19 14:23:29.651248 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:51271
+[2025-08-19 14:23:32.745273 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:51271
+[2025-08-19 14:23:36.658855 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:51271
+[2025-08-19 14:23:40.657421 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:51271
+[2025-08-19 14:23:44.652608 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:51271
+[2025-08-19 14:23:47.656253 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:51271
+[2025-08-19 14:23:50.657143 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:51271
+[2025-08-19 14:23:53.659437 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:51271
+[2025-08-19 14:23:57.657496 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:51271
+[2025-08-19 14:24:01.657439 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:51271
+[2025-08-19 14:24:05.657062 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:51271
+[2025-08-19 14:24:10.659936 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:59751
+[2025-08-19 14:24:12.659200 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:59751
+[2025-08-19 14:24:16.654110 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:59751
+[2025-08-19 14:24:20.650479 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:59751
+[2025-08-19 14:24:23.658966 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:59751
+[2025-08-19 14:24:27.656394 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:59751
+[2025-08-19 14:24:31.660366 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:59751
+[2025-08-19 14:24:35.649193 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:59751
+[2025-08-19 14:24:38.657818 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:59751
+[2025-08-19 14:24:41.659466 +07:00] INFO [src\rendezvous_server.rs:597] IP change of 44366489 from [::ffff:192.168.9.74]:53147 to [::ffff:192.168.9.1]:59751
+[2025-08-20 07:31:09.975888 +07:00] ERROR [src\rendezvous_server.rs:173] Failed to run hbbs test with 0.0.0.0:21116: Timeout of test_hbbs
+[2025-08-20 07:31:16.429432 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-20 07:31:16.429529 +07:00] INFO [src\rendezvous_server.rs:1205] Key: TdsL5oW7TwSsuyB1I6ytXkwgCil+ZKK85oND4I0gTnc=
+[2025-08-20 07:31:16.433257 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-20 07:31:16.459748 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-20 07:31:16.459784 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-20 07:31:16.459795 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-20 07:31:16.459800 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-20 07:31:16.459803 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-20 07:31:16.462065 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-20 07:31:16.462073 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-20 07:31:16.462107 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-20 07:31:16.462424 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-20 07:31:16.462457 +07:00] INFO [src\rendezvous_server.rs:185] Start
+[2025-08-20 07:31:22.840363 +07:00] INFO [src\peer.rs:102] update_pk 291937436 [::ffff:192.168.9.111]:56249 b"3c966eff-f25a-45e4-acae-3eebb8d0903f" b"\x96\x17\x14\x0e\x11<\0=WP\xb6r\t\xd8C\x9f\x12\x98:\x80\xc8\xfe\x86A\xee\x92G\x81\xe85\x97\xe9"
+[2025-08-20 08:19:17.676388 +07:00] INFO [src\common.rs:121] Private key comes from id_ed25519
+[2025-08-20 08:19:17.676464 +07:00] INFO [src\rendezvous_server.rs:1205] Key: TdsL5oW7TwSsuyB1I6ytXkwgCil+ZKK85oND4I0gTnc=
+[2025-08-20 08:19:17.690038 +07:00] INFO [src\peer.rs:84] DB_URL=C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config\db_v2.sqlite3
+[2025-08-20 08:19:17.759160 +07:00] INFO [src\rendezvous_server.rs:99] serial=0
+[2025-08-20 08:19:17.759186 +07:00] INFO [src\common.rs:45] rendezvous-servers=[]
+[2025-08-20 08:19:17.759190 +07:00] INFO [src\rendezvous_server.rs:101] Listening on tcp/udp :21116
+[2025-08-20 08:19:17.759193 +07:00] INFO [src\rendezvous_server.rs:102] Listening on tcp :21115, extra port for NAT test
+[2025-08-20 08:19:17.759195 +07:00] INFO [src\rendezvous_server.rs:103] Listening on websocket :21118
+[2025-08-20 08:19:17.761273 +07:00] INFO [src\rendezvous_server.rs:138] mask: None
+[2025-08-20 08:19:17.761280 +07:00] INFO [src\rendezvous_server.rs:139] local-ip: ""
+[2025-08-20 08:19:17.761299 +07:00] INFO [src\common.rs:45] relay-servers=[]
+[2025-08-20 08:19:17.761616 +07:00] INFO [src\rendezvous_server.rs:153] ALWAYS_USE_RELAY=N
+[2025-08-20 08:19:17.761650 +07:00] INFO [src\rendezvous_server.rs:185] Start

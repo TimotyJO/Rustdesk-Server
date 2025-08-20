@@ -1,0 +1,106 @@
+
+Manual Book – RustDesk Server AIO (LAN Mode + Offline Support)
+==============================================================
+
+1. Persiapan File Server
+------------------------
+Screenshot:
+    - Folder C:\RustDeskServer berisi:
+      * RustDesk_AIO.bat
+      * hbbs.exe
+      * hbbr.exe
+      * nssm.exe
+Keterangan:
+    Pastikan semua file server diletakkan di folder C:\RustDeskServer.
+    Jalankan RustDesk_AIO.bat dengan "Run as Administrator".
+
+2. Tampilan Menu Utama
+----------------------
+Screenshot:
+    - Batch window menampilkan menu lengkap 0–10.
+Keterangan:
+    Menu ini berisi semua fitur pengaturan RustDesk Server:
+    1. Install/Update Server
+    2. Start Services
+    3. Stop Services
+    4. Restart Services
+    5. Update Firewall
+    6. Status Server
+    7. Reset Keys
+    8. Offline Mode ON
+    9. Offline Mode OFF
+    10. Ganti IP/Subnet Server
+    0. Uninstall Server
+
+3. Install Server
+-----------------
+Screenshot:
+    - Proses menu 1 berjalan.
+Keterangan:
+    Pilih menu 1 untuk instalasi awal server.
+    Proses ini membuat folder server, menambah firewall whitelist,
+    dan menginstall service hbbs serta hbbr menggunakan NSSM.
+
+4. Start / Stop / Restart Service
+---------------------------------
+Screenshot:
+    - Menu 2 untuk start
+    - Menu 3 untuk stop
+    - Menu 4 untuk restart
+Keterangan:
+    Gunakan menu ini untuk menghidupkan, mematikan,
+    atau me-restart server RustDesk tanpa menghapus konfigurasi.
+
+5. Status Server
+----------------
+Screenshot:
+    - Output menu 6 menampilkan STATE = RUNNING dan daftar port listening.
+Keterangan:
+    Menu ini digunakan untuk memeriksa:
+    - Status service RustDesk
+    - Port yang listening
+    - Firewall rules aktif
+
+6. Reset Keys
+-------------
+Screenshot:
+    - Output menu 7 setelah membuat key baru.
+Keterangan:
+    Digunakan untuk mengganti key public/private.
+    Setelah reset, semua client harus diperbarui key-nya.
+
+7. Offline Mode ON
+------------------
+Screenshot:
+    - Output menu 8 menambahkan blokir di file hosts.
+Keterangan:
+    Mode ini memblokir domain publik RustDesk,
+    sehingga server hanya bisa digunakan di LAN.
+
+8. Offline Mode OFF
+-------------------
+Screenshot:
+    - Output menu 9 menghapus blokir domain publik RustDesk.
+Keterangan:
+    Mengembalikan koneksi ke server publik RustDesk,
+    sehingga bisa digunakan untuk remote via internet.
+
+9. Ganti IP/Subnet Server
+-------------------------
+Screenshot:
+    - Tampilan menu 10 saat input subnet baru.
+    - Contoh input: 192.168.8.0/24,192.168.9.0/23,192.168.11.0/24
+    - Output konfirmasi pembaruan firewall & restart service.
+Keterangan:
+    Mempermudah penggantian subnet/IP server tanpa edit manual.
+    Firewall diperbarui otomatis, service restart otomatis,
+    dan mode offline (jika aktif) dipertahankan.
+
+10. Uninstall Server
+--------------------
+Screenshot:
+    - Output menu 0 menghapus service dan firewall rules.
+Keterangan:
+    Menghapus semua konfigurasi RustDesk Server dari sistem:
+    - Service hbbs dan hbbr
+    - Firewall rules LAN

@@ -1,0 +1,403 @@
+[2025-08-11 11:30:03.486945 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 11:30:03.487163 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 11:30:03.487180 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 11:30:03.487198 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 11:30:03.487212 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 11:30:03.489466 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 11:30:03.489521 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 11:30:03.489525 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 11:30:03.489529 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 11:30:03.489533 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 11:30:14.539431 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 11:30:14.539852 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 11:30:14.539878 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 11:30:14.539917 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 11:30:14.539926 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 11:30:14.542268 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 11:30:14.542293 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 11:30:14.542297 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 11:30:14.542301 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 11:30:14.542305 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 11:35:03.609211 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 11:35:03.609294 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 11:35:03.609303 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 11:35:03.609312 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 11:35:03.609320 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 11:35:03.611485 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 11:35:03.611508 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 11:35:03.611513 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 11:35:03.611516 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 11:35:03.611520 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 11:35:32.980736 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 11:35:32.980817 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 11:35:32.980826 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 11:35:32.980835 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 11:35:32.980842 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 11:35:32.983170 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 11:35:32.983195 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 11:35:32.983200 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 11:35:32.983203 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 11:35:32.983222 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 11:36:12.850129 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 11:36:12.850212 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 11:36:12.850221 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 11:36:12.850230 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 11:36:12.850237 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 11:36:12.852380 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 11:36:12.852403 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 11:36:12.852407 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 11:36:12.852411 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 11:36:12.852415 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 11:43:54.955354 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 11:43:54.955456 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 11:43:54.955466 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 11:43:54.955475 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 11:43:54.955483 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 11:43:54.957792 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 11:43:54.957818 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 11:43:54.957823 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 11:43:54.957827 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 11:43:54.957846 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 11:45:02.867877 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 11:45:02.867963 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 11:45:02.867974 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 11:45:02.867982 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 11:45:02.867989 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 11:45:02.870291 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 11:45:02.870317 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 11:45:02.870321 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 11:45:02.870325 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 11:45:02.870346 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 11:51:25.042006 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 11:51:25.042091 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 11:51:25.042101 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 11:51:25.042110 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 11:51:25.042116 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 11:51:25.044378 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 11:51:25.044401 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 11:51:25.044405 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 11:51:25.044409 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 11:51:25.044413 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 12:12:21.936459 +07:00] INFO [src\relay_server.rs:452] New relay request 42ea4024-741b-4f82-b8b3-57ef7664b36f from [::ffff:192.168.9.19]:56892
+[2025-08-11 12:12:21.937500 +07:00] INFO [src\relay_server.rs:436] Relayrequest 42ea4024-741b-4f82-b8b3-57ef7664b36f from [::ffff:192.168.9.23]:52988 got paired
+[2025-08-11 12:12:21.937804 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-11 12:12:24.204349 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.23]:52988 closed
+[2025-08-11 12:12:27.408717 +07:00] INFO [src\relay_server.rs:452] New relay request dcb048a0-d7ed-4ad4-aa50-294041b16879 from [::ffff:192.168.9.23]:52996
+[2025-08-11 12:12:27.418828 +07:00] INFO [src\relay_server.rs:436] Relayrequest dcb048a0-d7ed-4ad4-aa50-294041b16879 from [::ffff:192.168.9.19]:56897 got paired
+[2025-08-11 12:12:27.418877 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-11 12:12:30.031621 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.19]:56897 closed
+[2025-08-11 13:39:08.280515 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 13:39:08.280621 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 13:39:08.280631 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 13:39:08.280640 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 13:39:08.280647 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 13:39:08.282984 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 13:39:08.283008 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 13:39:08.283013 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 13:39:08.283016 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 13:39:08.283020 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 13:39:26.772893 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 13:39:26.772975 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 13:39:26.772985 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 13:39:26.772994 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 13:39:26.773001 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 13:39:26.775267 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 13:39:26.775292 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 13:39:26.775297 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 13:39:26.775301 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 13:39:26.775319 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 13:44:06.723790 +07:00] INFO [src\relay_server.rs:452] New relay request b74988e7-6ad6-4e53-a134-9c83addd29d4 from [::ffff:192.168.9.23]:60203
+[2025-08-11 13:44:06.864886 +07:00] INFO [src\relay_server.rs:436] Relayrequest b74988e7-6ad6-4e53-a134-9c83addd29d4 from [::ffff:192.168.9.1]:50021 got paired
+[2025-08-11 13:44:06.864926 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-11 13:44:19.286810 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.1]:50021 closed
+[2025-08-11 13:44:21.208935 +07:00] INFO [src\relay_server.rs:452] New relay request 94e9ef0b-784a-46f4-8d8f-114beaee532c from [::ffff:192.168.9.23]:60231
+[2025-08-11 13:44:21.226114 +07:00] INFO [src\relay_server.rs:436] Relayrequest 94e9ef0b-784a-46f4-8d8f-114beaee532c from [::ffff:192.168.9.1]:50031 got paired
+[2025-08-11 13:44:21.226130 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-11 13:44:28.288799 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.1]:50031 closed
+[2025-08-11 13:44:47.235204 +07:00] INFO [src\relay_server.rs:452] New relay request d4d27eda-346e-484c-9523-142f55d28d27 from [::ffff:192.168.9.23]:60263
+[2025-08-11 13:44:47.242290 +07:00] INFO [src\relay_server.rs:436] Relayrequest d4d27eda-346e-484c-9523-142f55d28d27 from [::ffff:192.168.9.1]:50044 got paired
+[2025-08-11 13:44:47.242305 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-11 13:44:57.617634 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.1]:50044 closed
+[2025-08-11 13:45:39.335693 +07:00] INFO [src\relay_server.rs:452] New relay request bb20986f-e613-4ae3-810e-d803618adb60 from [::ffff:192.168.9.23]:60828
+[2025-08-11 13:45:39.342719 +07:00] INFO [src\relay_server.rs:436] Relayrequest bb20986f-e613-4ae3-810e-d803618adb60 from [::ffff:192.168.9.1]:50061 got paired
+[2025-08-11 13:45:39.342735 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-11 13:45:42.322785 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.1]:50061 closed
+[2025-08-11 14:05:09.204887 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 14:05:09.204970 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 14:05:09.204980 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 14:05:09.204989 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 14:05:09.204996 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 14:05:09.207415 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 14:05:09.207441 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 14:05:09.207445 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 14:05:09.207449 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 14:05:09.207453 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 14:22:15.245999 +07:00] INFO [src\relay_server.rs:452] New relay request a595d054-f81a-4f90-99ad-1c6d4ba82f07 from [::ffff:192.168.9.23]:64089
+[2025-08-11 14:22:15.278320 +07:00] INFO [src\relay_server.rs:436] Relayrequest a595d054-f81a-4f90-99ad-1c6d4ba82f07 from [::ffff:192.168.9.1]:56909 got paired
+[2025-08-11 14:22:15.278357 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-11 14:22:41.324124 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.1]:56909 closed
+[2025-08-11 14:22:46.519857 +07:00] INFO [src\relay_server.rs:452] New relay request 1753c144-650b-4435-85c2-bf1460af9999 from [::ffff:192.168.9.23]:64126
+[2025-08-11 14:22:46.569077 +07:00] INFO [src\relay_server.rs:436] Relayrequest 1753c144-650b-4435-85c2-bf1460af9999 from [::ffff:192.168.9.1]:56918 got paired
+[2025-08-11 14:22:46.569098 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-11 14:24:35.876117 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.1]:56918 closed
+[2025-08-11 14:25:13.142517 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 14:25:13.142600 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 14:25:13.142609 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 14:25:13.142618 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 14:25:13.142625 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 14:25:13.144771 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 14:25:13.144794 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 14:25:13.144799 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 14:25:13.144803 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 14:25:13.144806 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 14:25:59.422047 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 14:25:59.422129 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 14:25:59.422139 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 14:25:59.422147 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 14:25:59.422155 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 14:25:59.424437 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 14:25:59.424462 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 14:25:59.424467 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 14:25:59.424471 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 14:25:59.424491 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 14:26:36.457388 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 14:26:36.457474 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 14:26:36.457484 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 14:26:36.457492 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 14:26:36.457500 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 14:26:36.459742 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 14:26:36.459767 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 14:26:36.459772 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 14:26:36.459776 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 14:26:36.459779 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 14:32:02.913844 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 14:32:02.914024 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 14:32:02.914084 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 14:32:02.914094 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 14:32:02.914101 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 14:32:02.916463 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 14:32:02.916486 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 14:32:02.916491 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 14:32:02.916495 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 14:32:02.916499 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 14:32:31.394639 +07:00] INFO [src\relay_server.rs:452] New relay request 23a3e6d4-803f-48ee-b799-bae6f3756379 from [::ffff:192.168.9.23]:65171
+[2025-08-11 14:32:31.410850 +07:00] INFO [src\relay_server.rs:436] Relayrequest 23a3e6d4-803f-48ee-b799-bae6f3756379 from [::ffff:192.168.9.19]:60774 got paired
+[2025-08-11 14:32:31.410879 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-11 14:32:33.859466 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.19]:60774 closed
+[2025-08-11 14:39:27.906648 +07:00] INFO [src\relay_server.rs:452] New relay request eca0f11b-16e3-4467-88ba-10d70119e360 from [::ffff:192.168.9.23]:49379
+[2025-08-11 14:39:27.980720 +07:00] INFO [src\relay_server.rs:436] Relayrequest eca0f11b-16e3-4467-88ba-10d70119e360 from [::ffff:192.168.9.1]:57203 got paired
+[2025-08-11 14:39:27.980741 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-11 14:41:34.034210 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.1]:57203 closed
+[2025-08-11 14:41:45.640416 +07:00] INFO [src\relay_server.rs:452] New relay request 981d757d-c1d1-404c-8ae2-840a6c045a5e from [::ffff:192.168.9.23]:49772
+[2025-08-11 14:41:45.652025 +07:00] INFO [src\relay_server.rs:436] Relayrequest 981d757d-c1d1-404c-8ae2-840a6c045a5e from [::ffff:192.168.9.35]:51105 got paired
+[2025-08-11 14:41:45.652049 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-11 14:41:47.829718 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.35]:51105 closed
+[2025-08-11 15:07:39.453275 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 15:07:39.453358 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 15:07:39.453367 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 15:07:39.453376 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 15:07:39.453384 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 15:07:39.455616 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 15:07:39.455640 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 15:07:39.455644 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 15:07:39.455648 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 15:07:39.455652 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 15:15:18.065422 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 15:15:18.065516 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 15:15:18.065527 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 15:15:18.065536 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 15:15:18.065544 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 15:15:18.067785 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 15:15:18.067811 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 15:15:18.067815 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 15:15:18.067820 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 15:15:18.067824 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 15:20:53.398931 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 15:20:53.399017 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 15:20:53.399042 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 15:20:53.399052 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 15:20:53.399059 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 15:20:53.401369 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 15:20:53.401396 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 15:20:53.401401 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 15:20:53.401405 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 15:20:53.401423 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 15:22:22.575933 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 15:22:22.576015 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 15:22:22.576025 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 15:22:22.576033 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 15:22:22.576040 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 15:22:22.578420 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 15:22:22.578450 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 15:22:22.578454 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 15:22:22.578458 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 15:22:22.578462 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 15:23:07.560050 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 15:23:07.560139 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 15:23:07.560150 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 15:23:07.560159 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 15:23:07.560166 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 15:23:07.562426 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 15:23:07.562453 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 15:23:07.562457 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 15:23:07.562461 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 15:23:07.562466 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-11 15:23:44.074726 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-11 15:23:44.074810 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-11 15:23:44.074821 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-11 15:23:44.074830 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-11 15:23:44.074837 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-11 15:23:44.077072 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-11 15:23:44.077094 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-11 15:23:44.077099 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-11 15:23:44.077102 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-11 15:23:44.077107 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-12 07:51:05.009666 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-12 07:51:05.009713 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-12 07:51:05.009720 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-12 07:51:05.009731 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-12 07:51:05.009738 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-12 07:51:05.012443 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-12 07:51:05.012461 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-12 07:51:05.012465 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-12 07:51:05.012469 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-12 07:51:05.012491 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-12 08:27:31.301716 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-12 08:27:31.301915 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-12 08:27:31.301931 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-12 08:27:31.301946 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-12 08:27:31.301960 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-12 08:27:31.304771 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-12 08:27:31.304821 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-12 08:27:31.304825 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-12 08:27:31.304830 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-12 08:27:31.304833 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-14 10:11:24.028808 +07:00] INFO [src\relay_server.rs:452] New relay request 3d886401-f378-4965-89d7-b3f5cbb11202 from [::ffff:192.168.9.23]:49741
+[2025-08-14 10:11:26.758579 +07:00] INFO [src\relay_server.rs:436] Relayrequest 3d886401-f378-4965-89d7-b3f5cbb11202 from [::ffff:192.168.9.1]:64199 got paired
+[2025-08-14 10:11:26.758605 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-14 10:11:27.805592 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.1]:64199 closed
+[2025-08-14 10:11:29.070920 +07:00] INFO [src\relay_server.rs:452] New relay request e1c17b27-0e9c-4fcd-bde2-ee5dca7f04e2 from [::ffff:192.168.9.23]:49745
+[2025-08-14 10:11:29.101315 +07:00] INFO [src\relay_server.rs:436] Relayrequest e1c17b27-0e9c-4fcd-bde2-ee5dca7f04e2 from [::ffff:192.168.9.1]:64204 got paired
+[2025-08-14 10:11:29.101331 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-14 10:11:45.367627 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.1]:64204 closed
+[2025-08-14 10:38:01.793387 +07:00] INFO [src\relay_server.rs:452] New relay request a11ba7e3-bb43-4d24-9ff1-17b94937f258 from [::ffff:192.168.9.23]:52374
+[2025-08-14 10:38:01.806732 +07:00] INFO [src\relay_server.rs:436] Relayrequest a11ba7e3-bb43-4d24-9ff1-17b94937f258 from [::ffff:192.168.9.9]:53824 got paired
+[2025-08-14 10:38:01.806781 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-14 10:38:28.998089 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.9]:53824 closed
+[2025-08-14 10:38:55.365190 +07:00] INFO [src\relay_server.rs:452] New relay request 272e954d-02c4-4143-beba-fb4b10215d04 from [::ffff:192.168.9.9]:53856
+[2025-08-14 10:38:55.365658 +07:00] INFO [src\relay_server.rs:452] New relay request 272e954d-02c4-4143-beba-fb4b10215d04 from [::ffff:192.168.9.23]:52407
+[2025-08-14 10:39:14.381523 +07:00] INFO [src\relay_server.rs:452] New relay request b41ee205-74f3-4c97-88a6-0dd820ade9ac from [::ffff:192.168.9.23]:52672
+[2025-08-14 10:39:14.390119 +07:00] INFO [src\relay_server.rs:436] Relayrequest b41ee205-74f3-4c97-88a6-0dd820ade9ac from [::ffff:192.168.9.9]:53859 got paired
+[2025-08-14 10:39:14.390166 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-14 10:41:13.539400 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.9]:53859 closed
+[2025-08-14 10:42:31.920765 +07:00] INFO [src\relay_server.rs:452] New relay request c105a95d-9d27-4626-ac08-e1de02ffabeb from [::ffff:192.168.9.23]:52768
+[2025-08-14 10:42:31.932401 +07:00] INFO [src\relay_server.rs:436] Relayrequest c105a95d-9d27-4626-ac08-e1de02ffabeb from [::ffff:192.168.9.9]:49761 got paired
+[2025-08-14 10:42:31.932448 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-14 10:42:36.169999 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.9]:49761 closed
+[2025-08-14 10:43:29.798884 +07:00] INFO [src\relay_server.rs:452] New relay request 3a130b47-26fc-489f-bc63-11e622b5c81a from [::ffff:192.168.9.9]:49811
+[2025-08-14 10:43:29.798972 +07:00] INFO [src\relay_server.rs:436] Relayrequest 3a130b47-26fc-489f-bc63-11e622b5c81a from [::ffff:192.168.9.23]:52807 got paired
+[2025-08-14 10:43:29.798982 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-14 10:43:31.834849 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.23]:52807 closed
+[2025-08-14 10:43:44.659774 +07:00] INFO [src\relay_server.rs:452] New relay request 80c13a3b-6c92-477c-a1fa-a04a2b9c2f74 from [::ffff:192.168.9.23]:52822
+[2025-08-14 10:43:44.685294 +07:00] INFO [src\relay_server.rs:436] Relayrequest 80c13a3b-6c92-477c-a1fa-a04a2b9c2f74 from [::ffff:192.168.9.19]:59879 got paired
+[2025-08-14 10:43:44.685317 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-14 10:43:48.350443 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.19]:59879 closed
+[2025-08-14 10:44:08.129290 +07:00] INFO [src\relay_server.rs:452] New relay request bfcde233-1ad7-43be-9b06-1ee6f8e2d83f from [::ffff:192.168.9.23]:53097
+[2025-08-14 10:44:08.138330 +07:00] INFO [src\relay_server.rs:436] Relayrequest bfcde233-1ad7-43be-9b06-1ee6f8e2d83f from [::ffff:192.168.9.9]:49836 got paired
+[2025-08-14 10:44:08.138373 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-14 10:44:27.400303 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.9]:49836 closed
+[2025-08-14 10:44:33.501686 +07:00] INFO [src\relay_server.rs:452] New relay request f3339d1c-d427-46d8-aebf-fcb0cf4c9140 from [::ffff:192.168.9.9]:49915
+[2025-08-14 10:44:33.504017 +07:00] INFO [src\relay_server.rs:436] Relayrequest f3339d1c-d427-46d8-aebf-fcb0cf4c9140 from [::ffff:192.168.9.23]:53117 got paired
+[2025-08-14 10:44:33.504032 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-14 10:45:27.356965 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.23]:53117 closed
+[2025-08-16 09:41:10.756545 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-16 09:41:10.756758 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-16 09:41:10.756775 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-16 09:41:10.756791 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-16 09:41:10.756804 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-16 09:41:10.759142 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-16 09:41:10.759195 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-16 09:41:10.759200 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-16 09:41:10.759204 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-16 09:41:10.759207 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-16 09:41:59.854159 +07:00] INFO [src\relay_server.rs:452] New relay request 31219d13-1452-4abc-ae86-9b695bb62e48 from [::ffff:192.168.9.23]:51400
+[2025-08-16 09:41:59.863226 +07:00] INFO [src\relay_server.rs:436] Relayrequest 31219d13-1452-4abc-ae86-9b695bb62e48 from [::ffff:192.168.9.1]:53343 got paired
+[2025-08-16 09:41:59.863242 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-16 09:50:03.841928 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-16 09:50:03.842020 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-16 09:50:03.842032 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-16 09:50:03.842041 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-16 09:50:03.842049 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-16 09:50:03.844317 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-16 09:50:03.844342 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-16 09:50:03.844346 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-16 09:50:03.844350 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-16 09:50:03.844354 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-16 09:51:11.456002 +07:00] INFO [src\relay_server.rs:452] New relay request 92835e72-a7e3-4f33-8caf-94961d65cf6c from [::ffff:192.168.9.23]:52351
+[2025-08-16 09:51:11.464283 +07:00] INFO [src\relay_server.rs:436] Relayrequest 92835e72-a7e3-4f33-8caf-94961d65cf6c from [::ffff:192.168.9.1]:53506 got paired
+[2025-08-16 09:51:11.464313 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-16 09:54:26.321652 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.1]:53506 closed
+[2025-08-16 09:54:57.810426 +07:00] INFO [src\relay_server.rs:452] New relay request 1692fd68-00e8-44b2-b18b-c5cb17f4d265 from [::ffff:192.168.9.23]:52491
+[2025-08-16 09:54:57.816972 +07:00] INFO [src\relay_server.rs:436] Relayrequest 1692fd68-00e8-44b2-b18b-c5cb17f4d265 from [::ffff:192.168.9.1]:53546 got paired
+[2025-08-16 09:54:57.816988 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-16 09:55:11.251567 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.1]:53546 closed
+[2025-08-16 09:55:26.722912 +07:00] INFO [src\relay_server.rs:452] New relay request 5e38a9d9-1e38-4c23-91d2-5e29024fb5ba from [::ffff:192.168.9.23]:52764
+[2025-08-16 09:55:26.731448 +07:00] INFO [src\relay_server.rs:436] Relayrequest 5e38a9d9-1e38-4c23-91d2-5e29024fb5ba from [::ffff:192.168.9.1]:53555 got paired
+[2025-08-16 09:55:26.731464 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-16 10:03:47.609245 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.1]:53555 closed
+[2025-08-16 10:03:50.810273 +07:00] INFO [src\relay_server.rs:452] New relay request 7f04daae-1ab0-429b-a26a-34c43bd53d46 from [::ffff:192.168.9.23]:53524
+[2025-08-16 10:03:50.841383 +07:00] INFO [src\relay_server.rs:436] Relayrequest 7f04daae-1ab0-429b-a26a-34c43bd53d46 from [::ffff:192.168.9.1]:53611 got paired
+[2025-08-16 10:03:50.841408 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-16 11:26:11.133847 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.1]:53611 closed
+[2025-08-16 13:51:08.140756 +07:00] INFO [src\relay_server.rs:452] New relay request d7192b85-472f-469b-ad09-a97e81a7956b from [::ffff:192.168.9.23]:53502
+[2025-08-16 13:51:08.159909 +07:00] INFO [src\relay_server.rs:436] Relayrequest d7192b85-472f-469b-ad09-a97e81a7956b from [::ffff:192.168.9.19]:58798 got paired
+[2025-08-16 13:51:08.159932 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-16 13:51:58.925870 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.19]:58798 closed
+[2025-08-16 16:07:05.786202 +07:00] INFO [src\relay_server.rs:452] New relay request 4beaf0bc-88f0-4d64-bd87-6b7bd9dbfbe7 from [::ffff:192.168.9.23]:61349
+[2025-08-16 16:07:05.829934 +07:00] INFO [src\relay_server.rs:436] Relayrequest 4beaf0bc-88f0-4d64-bd87-6b7bd9dbfbe7 from [::ffff:192.168.9.1]:52334 got paired
+[2025-08-16 16:07:05.829956 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-16 16:10:59.941682 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.1]:52334 closed
+[2025-08-16 16:15:32.680468 +07:00] INFO [src\relay_server.rs:452] New relay request 8da2fee7-7255-40fc-8db9-8f3c61967096 from [::ffff:192.168.9.23]:62332
+[2025-08-16 16:15:32.694450 +07:00] INFO [src\relay_server.rs:436] Relayrequest 8da2fee7-7255-40fc-8db9-8f3c61967096 from [::ffff:192.168.9.1]:52435 got paired
+[2025-08-16 16:15:32.694470 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-16 16:44:45.878443 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.1]:52435 closed
+[2025-08-18 13:08:47.589484 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-18 13:08:47.614044 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-18 13:08:47.614318 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-18 13:08:47.614332 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-18 13:08:47.614511 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-18 13:08:47.617577 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-18 13:08:47.619721 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-18 13:08:47.619733 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-18 13:08:47.619737 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-18 13:08:47.619747 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
+[2025-08-19 13:08:31.542283 +07:00] INFO [src\relay_server.rs:452] New relay request 100eef64-2481-4d93-bc32-a1cc5523289e from [::ffff:192.168.9.23]:57209
+[2025-08-19 13:08:31.554701 +07:00] INFO [src\relay_server.rs:436] Relayrequest 100eef64-2481-4d93-bc32-a1cc5523289e from [::ffff:192.168.9.74]:63928 got paired
+[2025-08-19 13:08:31.554731 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-19 13:15:35.591252 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.74]:63928 closed
+[2025-08-19 13:17:43.715901 +07:00] INFO [src\relay_server.rs:452] New relay request 1552d1db-3097-4e12-9ffd-c3bcd6045084 from [::ffff:192.168.9.23]:57456
+[2025-08-19 13:17:43.730537 +07:00] INFO [src\relay_server.rs:436] Relayrequest 1552d1db-3097-4e12-9ffd-c3bcd6045084 from [::ffff:192.168.9.74]:64071 got paired
+[2025-08-19 13:17:43.730557 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-19 13:19:22.233495 +07:00] INFO [src\relay_server.rs:452] New relay request 8fb1fd3e-e6ac-4b07-b8e4-86e48ce5efc0 from [::ffff:192.168.9.23]:57541
+[2025-08-19 13:19:22.265813 +07:00] INFO [src\relay_server.rs:436] Relayrequest 8fb1fd3e-e6ac-4b07-b8e4-86e48ce5efc0 from [::ffff:192.168.9.74]:60275 got paired
+[2025-08-19 13:19:22.265834 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-19 13:22:01.217013 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.74]:60275 closed
+[2025-08-19 13:23:27.343195 +07:00] INFO [src\relay_server.rs:452] New relay request be4bc113-cdb4-4e47-9e23-dbe4d667276e from [::ffff:192.168.9.23]:57677
+[2025-08-19 13:23:27.359633 +07:00] INFO [src\relay_server.rs:436] Relayrequest be4bc113-cdb4-4e47-9e23-dbe4d667276e from [::ffff:192.168.9.74]:64225 got paired
+[2025-08-19 13:23:27.359650 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-19 13:23:57.801897 +07:00] INFO [src\relay_server.rs:446] Relay of [::ffff:192.168.9.74]:64071 closed: An existing connection was forcibly closed by the remote host. (os error 10054)
+[2025-08-19 13:24:08.594276 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.74]:64225 closed
+[2025-08-19 14:28:59.173175 +07:00] INFO [src\relay_server.rs:452] New relay request d6af84ed-23c9-48f7-bd8a-943a036914e6 from [::ffff:192.168.9.23]:58519
+[2025-08-19 14:29:00.289797 +07:00] INFO [src\relay_server.rs:436] Relayrequest d6af84ed-23c9-48f7-bd8a-943a036914e6 from [::ffff:192.168.9.74]:57684 got paired
+[2025-08-19 14:29:00.289821 +07:00] INFO [src\relay_server.rs:442] Both are raw
+[2025-08-19 14:31:56.291100 +07:00] INFO [src\relay_server.rs:448] Relay of [::ffff:192.168.9.74]:57684 closed
+[2025-08-20 08:19:15.254160 +07:00] INFO [src\relay_server.rs:61] #blacklist(blacklist.txt): 0
+[2025-08-20 08:19:15.254251 +07:00] INFO [src\relay_server.rs:76] #blocklist(blocklist.txt): 0
+[2025-08-20 08:19:15.254262 +07:00] INFO [src\relay_server.rs:82] Listening on tcp :21117
+[2025-08-20 08:19:15.254271 +07:00] INFO [src\relay_server.rs:84] Listening on websocket :21119
+[2025-08-20 08:19:15.254279 +07:00] INFO [src\relay_server.rs:87] Start
+[2025-08-20 08:19:15.256832 +07:00] INFO [src\relay_server.rs:105] DOWNGRADE_THRESHOLD: 0.66
+[2025-08-20 08:19:15.256858 +07:00] INFO [src\relay_server.rs:115] DOWNGRADE_START_CHECK: 1800s
+[2025-08-20 08:19:15.256862 +07:00] INFO [src\relay_server.rs:125] LIMIT_SPEED: 4Mb/s
+[2025-08-20 08:19:15.256878 +07:00] INFO [src\relay_server.rs:136] TOTAL_BANDWIDTH: 1024Mb/s
+[2025-08-20 08:19:15.256885 +07:00] INFO [src\relay_server.rs:146] SINGLE_BANDWIDTH: 16Mb/s
